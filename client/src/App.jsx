@@ -56,7 +56,7 @@ function App() {
 
     // Replace with your shop's WhatsApp number.
     window.open(
-      `https://wa.me/91XXXXXXXXXX?text=${encodeURIComponent(text)}`,
+      `https://wa.me/917827661641?text=${encodeURIComponent(text)}`,
       "_blank"
     );
   };
